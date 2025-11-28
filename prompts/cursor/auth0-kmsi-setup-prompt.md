@@ -328,7 +328,7 @@ exports.onExecutePostLogin = async (event, api) => {
     api.session.setExpiresAt(now + 7 * 24 * 60 * 60 * 1000);
   } else {
     // User didn't check - use ephemeral (non-persistent) cookie
-    api.session.setCookieMode('nonpersistent');
+    api.session.setCookieMode('non-persistent');
   }
 };
 ```
